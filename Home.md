@@ -10,7 +10,9 @@ GooglePlay商店: https://play.google.com/store/apps/details?id=io.iclubs.chat&u
 
 
 ==============更新日志=============
+
 正式版本7.7.2(3)版本-对应Telegram官方v7.7.2版本
+
 更新日志-特性
 
 1、完美支持中文简体/中文繁体（台湾/港澳地区）等
