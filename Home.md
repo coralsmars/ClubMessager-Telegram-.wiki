@@ -6,7 +6,7 @@ GooglePlay商店: https://play.google.com/store/apps/details?id=io.iclubs.chat&u
 
 官方频道: https://t.me/clubsmessagernews
 
-官方群: (Chinese & English): Join our channel (https://t.me/clubmessager) and click "加入聊天"
+官方群组: (Chinese & English):   (https://t.me/clubmessager) and click "加入聊天"
 
 
 ==============更新日志=============
